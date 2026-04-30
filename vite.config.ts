@@ -8,7 +8,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'logo-icon.png', 'project-1.png', 'project-2.png', 'project-3.png'],
+      includeAssets: ['logo-icon2.png', 'project-1.png', 'project-2.png', 'project-3.png'],
       manifest: {
         name: 'depox studio',
         short_name: 'depox',
@@ -18,23 +18,17 @@ export default defineConfig({
         display: 'standalone',
         icons: [
           {
-            src: 'favicon.svg',
-            sizes: 'any',
-            type: 'image/svg+xml',
-            purpose: 'any'
-          },
-          {
-            src: 'logo-icon.png',
+            src: 'logo-icon2.png',
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: 'logo-icon.png',
+            src: 'logo-icon2.png',
             sizes: '512x512',
             type: 'image/png'
           },
           {
-            src: 'logo-icon.png',
+            src: 'logo-icon2.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable'
