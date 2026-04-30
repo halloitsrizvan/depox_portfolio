@@ -5,6 +5,7 @@ import { FeaturesChess } from "./components/FeaturesChess";
 import { FeaturesGrid } from "./components/FeaturesGrid";
 import { Stats } from "./components/Stats";
 import { Testimonials } from "./components/Testimonials";
+import { Pricing } from "./components/Pricing";
 import { CtaFooter } from "./components/CtaFooter";
 
 function App() {
@@ -15,10 +16,11 @@ function App() {
         <Hero />
         <div className="bg-black relative z-10">
           <StartSection />
-          <FeaturesChess />
           <FeaturesGrid />
+          <FeaturesChess />
           <Stats />
-          <Testimonials />
+          <Testimonials /> 
+          <Pricing />
           <CtaFooter />
         </div>
       </main>

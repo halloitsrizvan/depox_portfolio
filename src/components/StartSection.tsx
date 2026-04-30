@@ -2,7 +2,7 @@ import { HlsVideo } from "./HlsVideo";
 
 export const StartSection = () => {
   return (
-    <section className="relative w-full min-h-[600px] flex items-center justify-center overflow-hidden py-24">
+    <section id="process" className="relative w-full min-h-[600px] flex items-center justify-center overflow-hidden py-24 scroll-mt-24">
       {/* Background Video */}
       <HlsVideo
         src="https://stream.mux.com/9JXDljEVWYwWu01PUkAemafDugK89o01BR6zqJ3aS9u00A.m3u8"
@@ -28,9 +28,14 @@ export const StartSection = () => {
         <p className="text-white/60 font-body font-light text-sm md:text-base max-w-lg mb-10">
           Share your vision. Our AI handles the rest—wireframes, design, code, launch. All in days, not quarters.
         </p>
-        <button className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium">
-          Get Started
-        </button>
+        <a
+          href="https://wa.me/918593826375"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium"
+        >
+          Contact Us
+        </a>
       </div>
     </section>
   );

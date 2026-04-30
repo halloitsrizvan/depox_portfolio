@@ -1,18 +1,18 @@
 const testimonials = [
   {
     quote: "A complete rebuild in five days. The result outperformed everything we'd spent months building before.",
-    name: "Sarah Chen",
-    role: "CEO, Luminary",
-  },
+    name: "Sameer",
+    role: "CEO, Sales Edappal",
+  }, 
   {
     quote: "Conversions up 4x. That's not a typo. The design just works differently when it's built on real data.",
-    name: "Marcus Webb",
-    role: "Head of Growth, Arcline",
+    name: "Robinh R",
+    role: "Founder, ROB Architects & Design Studio",
   },
   {
     quote: "They didn't just design our site. They defined our brand. World-class doesn't begin to cover it.",
-    name: "Elena Voss",
-    role: "Brand Director, Helix",
+    name: "Hibathulla",
+    role: "Founder, Brightpath Eduvora",
   },
 ];
 

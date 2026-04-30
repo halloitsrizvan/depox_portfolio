@@ -1,12 +1,12 @@
 import { HlsVideo } from "./HlsVideo";
 
 const stats = [
-  { value: "200+", label: "Sites launched" },
+  { value: "20+", label: "Sites launched" },
   { value: "98%", label: "Client satisfaction" },
   { value: "3.2x", label: "More conversions" },
   { value: "5 days", label: "Average delivery" },
 ];
-
+ 
 export const Stats = () => {
   return (
     <section className="relative w-full py-24 flex items-center justify-center overflow-hidden">

@@ -24,12 +24,17 @@ export const CtaFooter = () => {
             Your next website <br /> starts here.
           </h2>
           <p className="text-white/60 font-body font-light text-sm md:text-base max-w-md mb-10">
-            Book a free strategy call. See what AI-powered design can do. No commitment, no pressure. Just possibilities.
+            Let's build a digital presence that truly represents your brand. Book a free strategy call to see how we can help you grow.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <button className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium">
-              Book a Call
-            </button>
+            <a
+              href="https://wa.me/918593826375"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium"
+            >
+              Contact Us
+            </a>
             <button className="bg-white text-black rounded-full px-8 py-3 text-sm font-medium hover:bg-white/90 transition-colors">
               View Pricing
             </button>
@@ -39,7 +44,7 @@ export const CtaFooter = () => {
         {/* Footer Bar */}
         <div className="relative z-10 mt-auto w-full max-w-7xl mx-auto px-8 lg:px-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-white/40 text-xs font-body">
-            © 2026 Studio. All rights reserved.
+            © 2026 depox studio. All rights reserved.
           </div>
           <div className="flex items-center gap-6">
             {["Privacy", "Terms", "Contact"].map((link) => (

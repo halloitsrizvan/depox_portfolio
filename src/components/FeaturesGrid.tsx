@@ -1,31 +1,42 @@
-import { Zap, Palette, BarChart3, Shield } from "lucide-react";
+import { motion } from "motion/react";
+import { Code, Layout, Briefcase, ShoppingBag, PenTool } from "lucide-react";
 
 const features = [
   {
-    icon: Zap,
-    title: "Days, Not Months",
-    description: "Concept to launch at a pace that redefines fast. Because waiting isn't a strategy.",
+    icon: Code,
+    title: "Web Design",
+    description: "Creating stunning, user-centric interfaces that are both visually beautiful and intuitively easy to navigate. ",
   },
   {
-    icon: Palette,
-    title: "Obsessively Crafted",
-    description: "Every detail considered. Every element refined. Design so precise, it feels inevitable.",
+    icon: Code,
+    title: "Web Development",
+    description: "High-performance websites built with the latest technologies for speed, security, and scalability.",
   },
   {
-    icon: BarChart3,
-    title: "Built to Convert",
-    description: "Layouts informed by data. Decisions backed by performance. Results you can measure.",
+    icon: Layout,
+    title: "UI/UX Design",
+    description: "User-centric interfaces that blend aesthetic beauty with seamless, intuitive navigation.",
   },
   {
-    icon: Shield,
-    title: "Secure by Default",
-    description: "Enterprise-grade protection comes standard. SSL, DDoS mitigation, compliance. All included.",
+    icon: Briefcase,
+    title: "Portfolio",
+    description: "Captivating digital showcases that highlight your professional journey and achievements.",
+  },
+  {
+    icon: ShoppingBag,
+    title: "E-Commerce",
+    description: "Conversion-optimized online stores designed to turn visitors into loyal customers.",
+  },
+  {
+    icon: PenTool,
+    title: "Branding & Graphics",
+    description: "Distinct visual identities that communicate your brand's story across every platform.",
   },
 ];
 
 export const FeaturesGrid = () => {
   return (
-    <section className="py-24 px-8 lg:px-16 max-w-7xl mx-auto">
+    <section id="services" className="py-24 px-8 lg:px-16 max-w-7xl mx-auto scroll-mt-24">
       <div className="flex flex-col items-center text-center mb-16">
         <div className="liquid-glass rounded-full px-3.5 py-1 text-xs font-medium text-white font-body mb-6">
           Why Us
@@ -35,17 +46,30 @@ export const FeaturesGrid = () => {
         </h2>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {features.map((feature, i) => (
-          <div key={i} className="liquid-glass rounded-2xl p-6 flex flex-col items-start space-y-4">
-            <div className="liquid-glass-strong rounded-full w-10 h-10 flex items-center justify-center">
-              <feature.icon className="w-5 h-5 text-white" />
+          <motion.div
+            key={i}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: i * 0.1, duration: 0.5 }}
+            
+            className="liquid-glass rounded-2xl p-8 flex flex-col items-start space-y-6 group cursor-default transition-all duration-300 hover:shadow-[0_20px_50px_rgba(0,0,0,0.3)]"
+          >
+            <div className="liquid-glass-strong rounded-full w-12 h-12 flex items-center justify-center transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
+              <feature.icon className="w-6 h-6 text-white group-hover:text-white/100 transition-colors" />
             </div>
-            <h4 className="text-xl font-heading italic text-white">{feature.title}</h4>
-            <p className="text-white/60 font-body font-light text-sm leading-relaxed">
-              {feature.description}
-            </p>
-          </div>
+            <div className="space-y-3">
+              <h4 className="text-2xl font-heading italic text-white group-hover:translate-x-1 transition-transform duration-300">{feature.title}</h4>
+              <p className="text-white/60 font-body font-light text-base leading-relaxed group-hover:text-white/80 transition-colors duration-300">
+                {feature.description}
+              </p>
+            </div>
+            
+            {/* Subtle bottom accent line */}
+            <div className="absolute bottom-0 left-0 h-[2px] w-0 bg-gradient-to-r from-transparent via-white/20 to-transparent transition-all duration-500 group-hover:w-full" />
+          </motion.div>
         ))}
       </div>
     </section>
