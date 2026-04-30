@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 const plans = [
   {
     name: "Starter",
-    price: "$999",
+    price: "₹2,999",
     description: "Perfect for personal brands and simple landing pages.",
     features: [
       "Single Page Design",
@@ -13,12 +13,12 @@ const plans = [
       "Basic SEO",
       "5-Day Delivery",
     ],
-  },
+  }, 
   {
     name: "Growth",
-    price: "$2,499",
+    price: "₹9,999",
     description: "Ideal for startups and businesses ready to scale.",
-    features: [
+    features: [  
       "Up to 5 Pages",
       "Custom Animations",
       "E-Commerce Ready",
@@ -95,13 +95,20 @@ export const Pricing = () => {
               ))}
             </div>
 
-            <button className={`w-full py-4 rounded-full text-sm font-medium transition-all duration-300 ${
-              plan.popular 
-                ? "bg-white text-black hover:bg-white/90" 
-                : "liquid-glass-strong text-white hover:bg-white/5"
-            }`}>
+            <a
+              href={`https://wa.me/918593826375?text=${encodeURIComponent(
+                `Hi depox studio! I'm interested in the ${plan.name} plan. Can we discuss further?`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`w-full py-4 rounded-full text-sm font-medium transition-all duration-300 text-center ${
+                plan.popular 
+                  ? "bg-white text-black hover:bg-white/90" 
+                  : "liquid-glass-strong text-white hover:bg-white/5"
+              }`}
+            >
               Choose {plan.name}
-            </button>
+            </a>
           </motion.div>
         ))}
       </div>

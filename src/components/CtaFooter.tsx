@@ -31,13 +31,16 @@ export const CtaFooter = () => {
               href="https://wa.me/918593826375"
               target="_blank"
               rel="noopener noreferrer"
-              className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium"
+              className="liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium hover:bg-white/5 transition-colors"
             >
               Contact Us
             </a>
-            <button className="bg-white text-black rounded-full px-8 py-3 text-sm font-medium hover:bg-white/90 transition-colors">
+            <a 
+              href="#pricing"
+              className="bg-white text-black rounded-full px-8 py-3 text-sm font-medium hover:bg-white/90 transition-colors"
+            >
               View Pricing
-            </button>
+            </a>
           </div>
         </div>
 

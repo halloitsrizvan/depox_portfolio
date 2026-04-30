@@ -5,15 +5,16 @@ interface BlurTextProps {
   text: string;
   delay?: number;
   className?: string;
+  as?: React.ElementType;
 }
 
-export const BlurText = ({ text, delay = 100, className }: BlurTextProps) => {
+export const BlurText = ({ text, delay = 100, className, as: Component = "div" }: BlurTextProps) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, amount: 0.5 });
   const words = text.split(" ");
 
   return (
-    <div ref={ref} className={className}>
+    <Component ref={ref} className={className}>
       {words.map((word, i) => (
         <motion.span
           key={i}
@@ -38,6 +39,6 @@ export const BlurText = ({ text, delay = 100, className }: BlurTextProps) => {
           {word}
         </motion.span>
       ))}
-    </div>
+    </Component>
   );
 };

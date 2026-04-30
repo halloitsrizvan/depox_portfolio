@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { ArrowUpRight, Play } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { BlurText } from "./BlurText";
 
 export const Hero = () => {
@@ -42,6 +42,7 @@ export const Hero = () => {
 
         <BlurText
           text="The Website Your Brand Deserves"
+          as="h1"
           className="text-6xl md:text-7xl lg:text-[5.5rem] font-heading italic text-foreground leading-[0.8] tracking-[-4px] mb-8"
         />
 

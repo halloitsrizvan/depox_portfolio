@@ -8,12 +8,14 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'logo-icon.png'],
+      includeAssets: ['favicon.svg', 'logo-icon.png', 'project-1.png', 'project-2.png', 'project-3.png'],
       manifest: {
-        name: 'Depox Portfolio',
-        short_name: 'Depox',
-        description: 'Professional portfolio showcasing creative works and skills.',
-        theme_color: '#ffffff',
+        name: 'depox studio',
+        short_name: 'depox',
+        description: 'We design websites that shape how customers feel online. Premium web design and development agency.',
+        theme_color: '#000000',
+        background_color: '#000000',
+        display: 'standalone',
         icons: [
           {
             src: 'favicon.svg',
@@ -39,8 +41,9 @@ export default defineConfig({
           }
         ]
       },
-      devOptions: {
-        enabled: true
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,mp4}'],
+        maximumFileSizeToCacheInBytes: 5000000 // 5MB limit for caching
       }
     })
   ],
