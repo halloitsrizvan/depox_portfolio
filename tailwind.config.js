@@ -30,6 +30,14 @@ export default {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
         },
+        brand: {
+          DEFAULT: "#FF3B00",
+          hover: "#FF551C",
+          dark: "#D93200",
+          light: "#FF6633",
+          glow: "rgba(255, 59, 0, 0.35)",
+          subtle: "rgba(255, 59, 0, 0.08)",
+        },
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",

@@ -30,7 +30,7 @@ export const FeaturesChess = () => {
     <section id="work" className="py-24 px-8 lg:px-16 flex flex-col gap-32 max-w-7xl mx-auto scroll-mt-24">
       {/* Header */}
       <div className="flex flex-col items-center text-center mb-8">
-        <div className="liquid-glass rounded-full px-3.5 py-1 text-xs font-medium text-white font-body mb-6">
+        <div className="liquid-glass rounded-full px-4 py-1 text-xs font-medium text-brand-light font-body mb-6 border border-brand/20 shadow-[0_0_15px_rgba(255,59,0,0.1)]">
           Our Works
         </div>
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading italic text-white tracking-tight leading-[0.9]">
@@ -53,7 +53,7 @@ export const FeaturesChess = () => {
           >
             <div className="flex-1 space-y-6">
               <h3 className="text-3xl md:text-4xl lg:text-5xl font-heading italic text-white leading-tight">
-                {project.title}. <br /> {project.subtitle}
+                {project.title}. <br /> <span className="text-white/80">{project.subtitle}</span>
               </h3>
               <p className="text-white/60 font-body font-light text-base md:text-lg leading-relaxed">
                 {project.description}
@@ -62,10 +62,10 @@ export const FeaturesChess = () => {
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 liquid-glass-strong rounded-full px-8 py-3 text-sm font-medium text-white hover:bg-white/5 transition-colors group"
+                className="inline-flex items-center gap-2 liquid-glass-strong rounded-full px-8 py-3.5 text-sm font-medium text-white hover:text-white hover:border-brand/50 hover:shadow-[0_0_25px_rgba(255,59,0,0.3)] transition-all duration-300 group"
               >
-                Visit Project
-                <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                <span>Visit Project</span>
+                <ArrowUpRight className="w-4 h-4 text-brand-light group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </a>
             </div>
             <div className="flex-1 w-full">
@@ -73,13 +73,13 @@ export const FeaturesChess = () => {
                 href={project.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block liquid-glass rounded-2xl overflow-hidden shadow-2xl group cursor-pointer"
+                className="block liquid-glass rounded-2xl overflow-hidden shadow-2xl group cursor-pointer hover:border-brand/40 transition-all duration-500"
               >
                 <div className="relative aspect-video overflow-hidden">
                   <img
                     src={project.image}
                     alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-700"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-500" />
                 </div>
