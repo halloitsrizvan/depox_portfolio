@@ -86,7 +86,7 @@ export const Hero = () => {
             </div>
             <div className="flex flex-wrap justify-center items-center gap-12 md:gap-16">
               {["Muhammed Rizwan", "Muhammed Sabith", "Badrul Husain"].map((partner) => (
-                <span 
+                <span
                   key={partner}
                   className="text-2xl md:text-3xl font-heading italic text-white/60 hover:text-white transition-colors cursor-default"
                 >

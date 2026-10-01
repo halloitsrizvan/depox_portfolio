@@ -19,7 +19,7 @@ function App() {
           <FeaturesGrid />
           <FeaturesChess />
           <Stats />
-          <Testimonials /> 
+          <Testimonials />
           <Pricing />
           <CtaFooter />
         </div>
