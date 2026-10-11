@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Code, Layout, Briefcase, ShoppingBag, PenTool } from "lucide-react";
+import { Code, Share2, Briefcase, ShoppingBag, PenTool } from "lucide-react";
 
 const features = [
   {
@@ -13,9 +13,9 @@ const features = [
     description: "High-performance websites built with the latest technologies for speed, security, and scalability.",
   },
   {
-    icon: Layout,
-    title: "UI/UX Design",
-    description: "User-centric interfaces that blend aesthetic beauty with seamless, intuitive navigation.",
+    icon: Share2,
+    title: "Social Media Posters",
+    description: "Eye-catching, scroll-stopping visual creatives designed to captivate your audience and boost engagement across platforms.",
   },
   {
     icon: Briefcase,

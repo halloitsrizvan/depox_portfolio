@@ -6,6 +6,7 @@ import { FeaturesGrid } from "./components/FeaturesGrid";
 import { Stats } from "./components/Stats";
 import { Testimonials } from "./components/Testimonials";
 import { Pricing } from "./components/Pricing";
+import { ContactForm } from "./components/ContactForm";
 import { CtaFooter } from "./components/CtaFooter";
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
           <Stats />
           <Testimonials />
           <Pricing />
+          <ContactForm />
           <CtaFooter />
         </div>
       </main>

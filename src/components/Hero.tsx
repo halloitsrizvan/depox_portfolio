@@ -89,17 +89,17 @@ export const Hero = () => {
                 {
                   name: "Muhammed Rizwan",
                   role: "Co-Founder & Design",
-                  image: "/images/team_rizwan.jpg",
+                  image: "/images/team_rizwan.png",
                 },
                 {
                   name: "Muhammed Sabith",
-                  role: "Co-Founder & Tech",
+                  role: "Founder & Tech",
                   image: "/images/team_sabith.jpg",
                 },
                 {
                   name: "Badrul Husain",
                   role: "Creative Director",
-                  image: "/images/team_badrul.jpg",
+                  image: "/images/team_badrul.png",
                 },
               ].map((member) => (
                 <div

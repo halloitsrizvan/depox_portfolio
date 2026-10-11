@@ -15,7 +15,7 @@ export const Navbar = () => {
       </a>
 
       <div className="hidden md:flex items-center liquid-glass rounded-full px-2 py-1 gap-1">
-        {["Home", "Process", "Services", "Work", "Pricing"].map((link) => (
+        {["Home", "Process", "Services", "Work", "Pricing", "Contact"].map((link) => (
           <a
             key={link}
             href={`#${link.toLowerCase()}`}
@@ -27,9 +27,7 @@ export const Navbar = () => {
       </div>
 
       <a
-        href="https://wa.me/918593826375"
-        target="_blank"
-        rel="noopener noreferrer"
+        href="#contact"
         className="bg-brand hover:bg-brand-hover text-white rounded-full px-4 py-2 text-sm font-medium flex items-center gap-1.5 shadow-[0_0_20px_rgba(255,59,0,0.35)] hover:shadow-[0_0_25px_rgba(255,59,0,0.6)] transition-all duration-300 group"
       >
         <span>Contact Us</span>

@@ -31,9 +31,7 @@ export const CtaFooter = () => {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <a
-              href="https://wa.me/918593826375"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#contact"
               className="bg-brand hover:bg-brand-hover text-white rounded-full px-8 py-3.5 text-sm font-medium shadow-[0_0_25px_rgba(255,59,0,0.35)] hover:shadow-[0_0_35px_rgba(255,59,0,0.6)] transition-all duration-300"
             >
               Contact Us
@@ -55,15 +53,9 @@ export const CtaFooter = () => {
             <span className="text-white/40 text-xs font-body ml-2">© 2026. All rights reserved.</span>
           </div>
           <div className="flex items-center gap-6">
-            {["Privacy", "Terms", "Contact"].map((link) => (
-              <a
-                key={link}
-                href="#"
-                className="text-white/40 text-xs font-body hover:text-brand-light transition-colors"
-              >
-                {link}
-              </a>
-            ))}
+            <a href="#" className="text-white/40 text-xs font-body hover:text-brand-light transition-colors">Privacy</a>
+            <a href="#" className="text-white/40 text-xs font-body hover:text-brand-light transition-colors">Terms</a>
+            <a href="#contact" className="text-white/40 text-xs font-body hover:text-brand-light transition-colors">Contact</a>
           </div>
         </div>
       </div>
